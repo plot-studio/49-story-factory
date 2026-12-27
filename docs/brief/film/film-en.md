@@ -1,36 +1,28 @@
 # What If Your DOG Secretly Weighed 1,000 POUNDS?
 
-Английский — звучит. Курсив по-русски — что видно или слышно. Глава 1 уже озвучена, её слова не менять.
+**Backup titles:** What If Nobody on Earth Could Lift Your DOG… Except YOU? · What If You Carried a 1,000-Pound DOG for 10 YEARS… and Had NO Idea?
 
-### 1. Приют
+**Cover:** a schoolyard in bright sun. Left: a giant, red-faced strongman straining with both hands on a torn leash, the asphalt broken under his feet. Right, much bigger: you, yawning, with a small gray dog in a red vest under one arm. The vest is open on a black plate that says 1000 LB. The dog looks at the viewer, a paw to his lips. No other text.
+
+Plain text is spoken: the narrator plays every voice. *Italics are what we see or hear.* Chapter 1 is already recorded, its words are locked.
+
+### 1. The Shelter
+
+*Evening. You're fifteen. Yawning, you climb the stairs with a small gray dog in a red vest tucked under one arm. Every step cracks under your foot. The vest gapes open: iron plates inside, and a label that says 1000 LB. The dog looks straight at us and puts a paw to his lips.*
 
 What if your dog had been secretly training you for ten years… and you never even noticed?
 
-*Вечер. Тебе пятнадцать. Ты поднимаешься по лестнице, зеваешь, под мышкой — маленькая серая собака в красном жилете. Под каждым твоим шагом трескается ступенька. Жилет расходится: внутри железные диски. Собака смотрит в камеру и прикладывает лапу к губам.*
-
-You're five. You're at the animal shelter, and today you get to pick a dog.
-
-*Коридор с клетками. Ты держишь маму за руку. Все собаки разом вскакивают.*
-
-And every single one of them wants to be the one. One's dancing. One's doing backflips. One's pretending to be a cat.
-
-*Третий пёс сидит на ящике в картонных кошачьих ушах и медленно сталкивает миску с края.*
+You're five. You're at the animal shelter, and today, you get to pick a dog. And every single one of them wants to be the one. One's dancing. One's doing backflips. One's pretending to be a cat.
 
 And in the last cage, there's a small gray one, with enormous eyebrows. He doesn't even get up. He just looks you over, from your hair down to your shoes. Then he rolls a ball out between the bars.
 
-It stops against your foot. You roll it back.
-
-He rolls it out again. Faster. You catch it.
-
-He looks up at the clock on the wall. Two seconds.
+It stops against your foot. You roll it back. He rolls it out again. Faster. You catch it. He looks up at the clock on the wall. Two seconds.
 
 YOU: Mom! I pick this one!
 
 The lady from the shelter drops her keys.
 
 FINCH: He sent the last eleven families home!
-
-*Мятый листок на клетке: одиннадцать зачёркнутых семейных фото.*
 
 He doesn't do tricks, she says. He doesn't do kisses. You name him Potato. He closes his eyes for a second. Then he accepts it.
 
@@ -42,15 +34,15 @@ YOU: Mom? Is Potato getting heavier?
 
 MOM: He had the same dinner as yesterday, sweetheart.
 
-*Темнота под кроватью. Две брови. Лапа что-то задвигает в подушку.*
+And under your bed, something goes…
 
-And under your bed, something goes *clink*.
+*Clink.*
 
-### 2. Красный жилет
+### 2. The Red Vest
 
-*Зима. Прихожая. Мама штопает свитер ярко-оранжевой ниткой. Катушка огромная. Потом надевает на Картошку красный жилет.*
+*Winter. The hallway. Mom is mending a sweater with bright orange thread, off a giant spool. Potato is wearing a red vest.*
 
-That winter, Potato gets a little red vest. Mom says she found it on sale, although it fits him suspiciously well. She's been mending everything in the house with the same bright orange thread for years, because it's the only color she has. And from that day on, there's one rule in your house. Nobody touches the vest.
+That winter, Potato gets a little red vest. Mom says she found it on sale, although it fits him suspiciously well. She mends everything in the house with the same bright orange thread, because it's the only color she has. And from that day on, there's one rule. Nobody touches the vest.
 
 Other kids walk their dogs on a leash. You carry yours under one arm, while he silently inspects the neighborhood.
 
@@ -58,11 +50,21 @@ NEIGHBOR: Is he sick?
 
 MOM: No. He's management.
 
-*Лето. Надувной бассейн. Картошка в жилете сидит на дне и смотрит вверх. Из воды торчит соломинка.*
+*The town square. In the middle, on the grass, something huge under a green tarp. A sign: THE STONE. 900 LB. Behind the rooftops, a white mountain.*
+
+Every walk ends in the town square, because that's where Potato puts a paw on your arm. Under the green tarp is the Stone. Nine hundred pounds. Once a year, at the fair, the tarp comes off, and anybody fifteen or older gets one try. They've been trying for twenty-one years. Nobody's ever done it.
+
+Potato looks at the Stone. He looks at your arms. He looks at the Stone again.
+
+YOU: What?
+
+And then, for a long time, he looks at the mountain.
+
+*Summer. An inflatable pool. Potato sits on the bottom in his vest, looking up. A drinking straw sticks out of the water.*
 
 MOM: Isn't he hot in that?
 
-*Картошка поворачивает к ней голову. Поднимает одну бровь.*
+*Potato turns his head. One eyebrow goes up.*
 
 MOM: I was just asking.
 
@@ -74,45 +76,47 @@ YOU: Mom, did we do that?
 
 MOM: It's an old house.
 
-### 3. Пять пятьдесят восемь
+### 3. Two Minutes to Six
 
-*Темно. Будильник: 5:58. Две брови над тобой, очень близко. На Картошке жилет.*
+*Dark. An alarm clock: 5:58. Two eyebrows, very close above you. The vest is on.*
 
-And then there are the mornings, which always start the same way. At two minutes to six, Potato climbs onto your chest, leans down, and sticks his ear right in your mouth.
+And then there are the mornings. At two minutes to six, Potato climbs onto your chest, leans down, and sticks his ear right in your mouth.
 
 YOU: Mom! He's doing it again!
 
 MOM: He's checking if you brushed your teeth!
 
-You push him off with both arms. He climbs back up, and in goes the ear. You push him off, he climbs back up, and it goes on like that about ten times. Finally you give up, and you let out one long sigh. And all of a sudden he settles down, as if he finally got what he came for. He slides onto the pillow, and he snores. And you lie there staring at the ceiling, because now you're wide awake.
+You push him off with both arms. He climbs back up, and in goes the ear. You push him off, he climbs back up, and it goes on like that about ten times. Finally you give up and let out one long sigh. And all of a sudden he settles down, as if he finally got what he came for. He slides onto the pillow and snores. You lie there staring at the ceiling, because now you're wide awake.
 
 You start brushing your teeth twice. It doesn't help.
 
-### 4. Левый ботинок
+### 4. The Left Shoe
 
-*Прихожая. Часы: 7:40. Ты стоишь в одном ботинке.*
+*The hallway. The clock: 7:40. You're standing there in one shoe.*
 
-At seven forty, your left shoe disappears. Never the right one. On Monday you find it behind the washing machine, on Tuesday it's on top of the fridge, and on Wednesday the mailman brings it back.
+At seven forty, your left shoe disappears. Never the right one. On Monday it's behind the washing machine, on Tuesday it's on top of the fridge, and on Wednesday the mailman brings it back.
 
 MAILMAN: You still owe postage on this.
 
-So little by little, you learn to notice things. There's a wet nose print on the window, there's one gray hair on the gate, and somebody has knocked the snow off the third branch. By spring, you walk out onto the porch in one shoe, you look left, you look up, and you say one word.
+The first time, it takes you forty minutes. So little by little, you learn to notice things. A wet nose print on the window. One gray hair on the gate. Somebody has knocked the snow off the third branch. By spring, you walk out onto the porch in one shoe, look left, look up, and say one word.
 
 YOU: Birdhouse.
 
-*Из ботинка высовывается скворец. Он уже повесил занавески.*
+Six seconds. In the window behind you, Potato looks at the clock.
+
+*A starling leans out of the shoe. It has already put up curtains.*
 
 The neighbors' cat, Gerald, watches all of this from the fence. Every morning he and Potato stare at each other for exactly one minute, and then they both go to work. Neither of them will say where.
 
-Now, he doesn't do tricks, we all remember that. But if you subscribe right now, he'll do one. Go ahead, he's waiting.
+Now, Potato doesn't do tricks. We've been over this. But subscribe right now, and he'll do one.
 
-*Картошка смотрит прямо на нас. Очень медленно поднимает одну бровь. Опускает.*
+*Potato looks straight at us. One eyebrow. Very slowly, up. Down.*
 
-That was it. That was the trick. Please don't ask for another one, he's exhausted.
+That was it. That was the trick.
 
-### 5. Двести двенадцать ям
+### 5. Two Hundred and Twelve Holes
 
-*Двор. Из-под газона глухо звонит телефон.*
+*The yard. Somewhere under the lawn, a phone is ringing.*
 
 When you're seven, Potato starts burying things. First it's the remote, then it's the good scissors, and then it's Mom's phone.
 
@@ -120,7 +124,7 @@ MOM: Dig faster! That's my boss calling!
 
 YOU: Where's the shovel?
 
-*Картошка очень внимательно смотрит на соседнюю клумбу. Из неё торчит ручка лопаты. Потом не торчит.*
+*Potato looks very carefully at a flower bed. A shovel handle is sticking out of it. Then it isn't.*
 
 So you dig with your hands. By August there are two hundred and twelve holes in the yard, and Mom is telling everybody she's putting in a garden.
 
@@ -132,43 +136,29 @@ That same summer, your ball rolls into the street. You take one step after it, a
 
 A truck goes by, so close that it takes your hat.
 
-*Кепка уезжает на зеркале грузовика. Лапа поднимается. Картошка смотрит в другую сторону, будто он тут ни при чём.*
+*The hat rides away on the truck's mirror. The paw lifts. Potato is looking the other way, as if he had nothing to do with it.*
 
 So now you know. When there's a paw on your shoe, you wait. And the two of you never talk about it.
 
-### 6. Перегруз
+### 6. The Cheese
 
-*Клиника. Ветеринар в перчатках. Картошка сидит на полу.*
+*Morning. The kitchen. An open fridge, an empty plate. Mom in a robe, with a magnifying glass.*
 
-When you're eight, you bring Potato in for his shots, you set him on the floor, and you go get a juice box from the machine.
+When you're eight, somebody starts stealing the cheese. Mom suspects you. You suspect Mom. Nobody even questions Potato. He'd need somebody to carry him back upstairs, and that somebody is you.
 
-VET: Okay, little guy, up on the table.
+MOM: Fine. I'm getting a camera.
 
-She bends down, wraps her arms around him, and doesn't come back up. A second vet comes to help, and then a third one, the one who does horses.
+She hangs it in the hallway, where it can see the stairs, the kitchen, and, through the glass door, all the way out to the fence. And the very next morning, you catch the thief. It's Gerald. He's asleep on the fence, with crumbs in his whiskers.
 
-*Трое взрослых висят на маленькой собаке. Собака читает плакат о глистах.*
+GERALD: …Meow?
 
-You come back with your juice, pick Potato up with your free hand, and put him on the table. The table sits down on the floor.
+Case closed. The camera stays up, because Mom likes the little red light. Nobody ever watches the recording. Which is a pity. Because the cheese isn't even the strangest thing on it.
 
-VET: What does he have for breakfast?
+*Potato, by the window. He and Gerald look at each other. Gerald narrows his eyes.*
 
-YOU: Same as yesterday.
+### 7. Pet Day
 
-*Лифт клиники. Внутри дяденька с чемоданом, дама, двое грузчиков с диваном. Входите вы с мамой, Картошка у тебя под мышкой. Горит: «ПЕРЕГРУЗ».*
-
-On the way out, a sign lights up in the elevator: overload. A man with a suitcase gets out, and the light stays on. A lady gets out, then the two movers, then their couch, then Mom. Now it's just you and your dog, and the light is still on. So you carry him down the stairs, and the elevator follows you, very relieved.
-
-That fall, a burglar breaks into your house. There's a small dog sitting on the bottom step, and the burglar decides to move him. That's how the police find him in the morning, bent in half, in tears.
-
-OFFICER: How long have you been here?
-
-BURGLAR: Since one a.m. At two minutes to six he left for a second. By then I couldn't straighten up.
-
-After that, Mom puts a camera in the hallway, the kind that can see the stairs, the kitchen, and the boiler. Nobody ever checks the recordings. She just sleeps better when the little red light is blinking.
-
-### 7. Камень
-
-*Школьный двор, День питомца. Беа держит улитку на ладони.*
+*The schoolyard. Bea holds a snail in her palm.*
 
 When you're nine, you meet Bea. For Pet Day, she brings a snail named Lightning, you bring Potato, and Tyler Voss doesn't bring anybody. He's the strongest kid in school, and pets cross the street when they see him.
 
@@ -176,41 +166,55 @@ TEACHER: And what can your dog do?
 
 YOU: Sit.
 
-*Картошка сидит. Хлопает один человек, и это Беа.*
+*Potato sits. One person claps. It's Bea.*
 
 TYLER: Watch me make him fly!
 
-He grabs Potato by the vest, and he pulls. Tyler goes red, then he goes purple, and then he goes a color that only comes in the big box of crayons. Two kids grab onto Tyler, three more grab onto them, and now six people are pulling on one dog.
+He grabs Potato by the collar of the vest and pulls. Tyler goes red, then purple, and then a color that only comes in the big box of crayons. Two kids grab onto Tyler, three more grab onto them, and now six people are pulling on one dog.
 
-*Мимо них, от края до края, спокойно проползает Молния.*
+*Across the whole frame, from edge to edge, Lightning calmly crawls past them.*
 
 BEA: Lightning's winning.
 
-Potato yawns. The bell rings, so you tuck him under your arm and go to math.
+The bell rings, so you tuck Potato under your arm and go to math. And that's what Tyler can't forgive.
 
-TYLER: Hey! They let you try the Stone when you're fifteen! Then we'll see who's strong!
+TYLER: Hey! When we're fifteen! You and me! At the Stone!
 
-The Stone sits in the middle of the town square, and it weighs nine hundred pounds. Once a year, at the fair, everybody who's turned fifteen gets to try and lift it, and in thirty-one years, nobody has. And you should know, you are absolutely sure that you're weak. The heaviest thing you've ever carried in your life is one small dog, and your legs still shake on step nine.
+The whole schoolyard hears it. And here's the thing: you honestly believe you're weak. The heaviest thing you've ever carried in your life is one small dog, and your legs still shake on step nine, so you hoist him up onto your shoulder. And that's usually when he puts his head down on your neck. You figure he's sleepy.
 
 YOU: Maybe I'll be sick that day.
 
-BEA: That's six years from now.
+BEA: You've got six years. You could just train.
 
-YOU: I can feel it coming on.
+YOU: With who?
 
-### 8. На колёсиках
+*Under your arm, Potato slowly turns his head and looks at you.*
 
-*Ты идёшь домой длинной дорогой. На указателе «ПЛОЩАДЬ» стрелка налево. Ты сворачиваешь направо.*
+### 8. In Training
 
-So you spend six years getting ready to be humiliated. You take the long way around the square, just so you don't have to look at that Stone. And when Mom drops an earring under the fridge, you hold up the fridge so she can see better, and you sigh.
+*Your room. A laptop on the bed. On the screen: a mountain of a man with a championship belt. You hold Potato on your hip so he can see, too.*
 
-YOU: If it ever rolls under the stove, we'll have to call somebody strong.
+So you find a trainer. He's the strongest man in the world, it says so on his belt, and he has a channel.
 
-In year three, Bea's family moves in right across the street, and four movers have been standing on the porch around a piano for two hours.
+STRONGMAN: Rule one! Every day, carry something heavy! Every day, make it a little heavier!
 
-YOU: Which room do you want it in?
+YOU: We don't have anything heavy.
 
-*Ты поднимаешься с пианино на плече. На пианино сидит мальчик лет трёх: роликовые коньки, вязаная шапка с зубцами динозавра, сползает на глаза, зелёные варежки велики. Грузчики медленно садятся на бордюр.*
+*You shift Potato to the other hip, because this arm is tired. The floorboard bends.*
+
+You save up your allowance, and you buy dumbbells. They're pink, and they're two pounds each. You do a hundred in the morning and a hundred at night, and you can't feel a thing.
+
+YOU: I think they're broken.
+
+Potato drops them down the storm drain. You fish them out. He finds a deeper one. It's the only time you've ever seen him jealous.
+
+STRONGMAN: Rule two! Never skip a day!
+
+And you never do. One afternoon, when you're twelve, you're rushing home to your pink dumbbells, and there's a piano blocking the sidewalk. Bea's family is moving in across the street, and four movers have been trying to get it up the porch steps for two hours.
+
+YOU: Sorry, I'm in a hurry. Which room?
+
+*You go up the porch steps with the piano on your shoulder. On top of it sits a boy, about three: roller skates, a knitted dinosaur hat sliding over his eyes, green mittens much too big. Slowly, the movers sit down on the curb.*
 
 BEA: That's a piano!
 
@@ -220,149 +224,209 @@ PIP: I have wheels too!
 
 BEA: That's my brother. He wouldn't get off.
 
-There's only one thing you're clearly getting better at. These days you find the shoe right away. It used to be up on the chimney, then it was on the fence, then on the gate, and lately it's just under the doormat.
+*On the curb, next to the movers, Potato looks at the clock tower. He nods.*
 
-YOU: I've got him all figured out!
+And you can tell the training is working, because these days you find the shoe right away. It used to be up on the chimney. Then it was on the fence, then on the gate, and lately it's just under the doormat.
 
-*Картошка смотрит на коврик. Потом на забор, долго. Потом отворачивается.*
+YOU: I'm a machine!
 
-And every night he sits at the bottom of the stairs and waits, and every night the two of you go up. On step nine your legs start to shake, and right there, every time, he puts his head down on your neck. You think he's just sleepy.
+*Potato looks at the doormat. Then at the fence, for a long time. Then he looks away.*
 
-### 9. Снег
+### 9. Snow
 
-*Ночь. Прихожая. За окном чёрная гора и густой снег. Картошка сидит у стекла без жилета, маленький.*
+*Night. The hallway. Out the window, a black mountain and thick snow. Potato sits at the glass without his vest. He's very small.*
 
-Some nights, Potato doesn't go to bed. When it snows, he sits at the window and looks at the mountain.
+There's one kind of night when Potato doesn't care about training, or shoes, or cheese. When it snows, he sits at the window and looks at the mountain.
 
-One night, when you're eleven, you wake up, and the pillow next to you is cold. It's three in the morning. You go downstairs and sit on the floor next to him, and you can feel him shaking, even though the heater is on.
+You're thirteen the first time you wake up and the pillow next to you is cold. It's three in the morning. You go downstairs and sit on the floor beside him. The heater is on, and he's shaking.
 
 YOU: What's out there?
 
-*На горе ни одного огня.*
+*On the mountain, not one light.*
 
-He puts his paw on your foot. That means wait, so you wait, even though you don't know what for. You pull one jacket over the both of you. And at two minutes to six, he finally breathes out, like he's been holding his breath all night. He pushes his nose under your arm, and he sleeps until noon.
+He puts his paw on your foot. That means wait. So you wait, even though you don't know what for. You pull one jacket over both of you. And at two minutes to six, he finally breathes out, like he's been holding his breath all night. He pushes his nose under your arm, and he sleeps until noon.
 
 And until noon, you don't move that arm.
 
-### 10. Сладкая вата
+### 10. Not Tonight
 
-*Ярмарка. Большая карусель. Табличка с длинным списком имён. Хвост очереди заворачивает за карусель, самого Камня отсюда не видно. Камень стоит на газоне посреди площади, под единственным деревом.*
+*June. A poster: FAIR. SATURDAY. The names in two columns. The last two: TYLER VOSS. And you.*
 
-And then you're fifteen. You didn't manage to get sick, and Tyler personally signed you up, right after himself. The line goes all the way around the carousel, so you can't see what's happening up front. One guy gets helped away, the next one leaves on a stretcher. And you're standing there with two cotton candies, one of them for Bea, and you're looking for some shade.
+And then you're fifteen, and it's one week to the Stone. You can't sleep. You can't eat. You've watched every video on that channel twice. And that afternoon, he posts a new one.
 
-There's only one spot with any shade, and somebody left a big rock in it.
+STRONGMAN: Rule three! The final week, rest your arms! Lift nothing! Nothing!
+
+That night, Potato sits down at the bottom of the stairs, and he waits.
+
+YOU: Not tonight, buddy. I'm saving my arms.
+
+*Behind you, he puts one paw on the first step. He takes it back.*
+
+You go up alone. On step nine, you slow down, out of habit. But nothing lands on your neck.
+
+*Two in the morning. The vest lies empty at the bottom of the stairs.*
+
+But at two minutes to six, there's an ear in your mouth.
+
+YOU: Mom? Did you carry Potato up here?
+
+MOM: With my back? I thought you did.
+
+You look at Potato. Potato looks at the ceiling.
+
+On Monday, not tonight. On Tuesday, not tonight. On Wednesday he brings you his pillow, in case that's the problem.
+
+YOU: It's just till Saturday. You wouldn't get it. This is serious training.
+
+And every morning, there he is. Except on Saturday. On Saturday, it's four minutes after six when he finally makes it onto your chest, and he's breathing like he ran the whole way.
+
+YOU: You know what? You're out of shape.
+
+And you put him on a diet.
+
+### 11. The Fair
+
+*The square in full summer. A carousel, music, a crowd. The line for the Stone wraps around behind the carousel. The green tarp lies folded on the grass.*
+
+The funny thing is, you've never actually seen the Stone. Just the tarp. Every year, on fair day, you get a stomachache. And now the line goes all the way around the carousel, and you still can't see a thing. One guy comes back walking sideways. The next one comes back on a stretcher. And then it's Tyler's turn, and you hear the whole square count to three, and then the whole square goes: ohhhh.
+
+You're holding Bea's cotton candy and your own, your mouth is dry, and you need to sit down somewhere in the shade. But the only shady spot has a big rock in it.
 
 YOU: Excuse me, is this anybody's?
 
-*Вся очередь смотрит вслед носилкам. У Камня никого. Ты подходишь к нему с другой стороны.*
+*Everybody is watching the medics fan Tyler with a hot dog tray. Nobody turns around. You've come up to it from behind, where there's no sign.*
 
 Nobody answers, so you nudge it over with your foot. Then you feel bad, because it left a mark on the grass. So you hold the cotton candy in your teeth, pick the rock up, and put it right back where it was.
 
-*Очередь оборачивается.*
+*A hot dog falls off the tray.*
 
-The whole fair stops. Even the carousel stops, and nobody turned it off. Very slowly, Tyler crosses out his own name.
+The music stops. Even the carousel stops, and nobody turned it off.
 
-YOU: So where's the Stone?
+YOU: Is it my turn yet?
 
-BEA: You just put it back.
+BEA: You just had it.
 
-By morning, nine million people have watched the video. Half of them say the rock is foam. The other half want to know how you train, so you leave them an honest answer. "I don't. I just carry my dog to bed every night."
+*Your face. The sign. The rock. Your hands. Your face.*
 
-On Saturday, the strongest man in the world is standing on your porch. It says so on his belt.
+YOU: THE DUMBBELLS WORK!
 
-STRONGMAN: Who's your trainer?
+*In the crowd, Potato slowly covers his eyes with one paw.*
 
-YOU: I don't have a trainer.
+By Monday, nine million people have seen the video, and there isn't a pink dumbbell left in the country. And on Tuesday, the strongest man in the world is standing on your porch. He had to turn sideways to fit.
+
+STRONGMAN: Kid. Who's your trainer?
+
+YOU: You are! I did everything you said!
+
+You show him the dumbbells. He holds them for a while, one on each finger.
+
+STRONGMAN: These are earrings.
 
 Behind you, somebody coughs.
 
-The strongman looks down. He sees the eyebrows, he sees the red vest, and he sees the way the floorboards are bending underneath it. He gets down on one knee, slides two fingers under Potato, and tries. His belt snaps.
+The strongman looks down. He sees the eyebrows, he sees the red vest, and he sees the porch boards bending under one small dog. He gets down on one knee, slides two fingers under Potato, and tries. His belt snaps.
 
-STRONGMAN: Coach. Please. Train me.
+*Silence. He takes off his hat.*
 
-*Картошка осматривает его, от макушки до ботинок. Кладёт лапу ему на нос и медленно отодвигает от себя.*
+STRONGMAN: What else do you do every day?
 
-The strongman isn't offended. He puts up a tent across the street, and he says he'll wait.
+YOU: Nothing. I just carry my dog up to bed.
 
-Meanwhile, Bea is reading your comment again. And again. And then she looks up.
+*Very slowly, all three of them turn to Potato. Potato looks at the ceiling. There is no ceiling. It's a porch.*
 
-BEA: Don't you guys have a camera in the hallway?
+BEA: …You guys have a camera, right?
 
-### 11. Задом наперёд
+### 12. Backwards
 
-*Кухня, ночь. Ноутбук. Две головы вплотную к экрану. Дата на записи: семь лет назад.*
+*The kitchen, night. A laptop. You, Bea, and the enormous Strongman, squeezed onto one bench. On the screen: the date, seven years ago.*
 
-Seven years of recordings, and nobody has ever watched a single one. Bea opens the very first night and turns up the brightness. On the screen, it's two fourteen in the morning, and the hallway is empty.
+Seven years of recordings, and nobody has ever watched one. Bea opens the very first night. On the screen, it's two fourteen in the morning, and the hallway is empty.
 
 And then Potato comes down the stairs. No vest. Backwards. And, as far as you can tell, enjoying himself.
 
-*Он скользит по перилам, открывает лапой холодильник, берёт сыр и взлетает наверх через три ступеньки.*
+*He slides down the banister, opens the fridge with one paw, takes the cheese. He walks out the front door, crosses to the fence, and sprinkles the crumbs, one by one, onto Gerald's sleeping whiskers.*
 
-YOU: He can do stairs?!
+BEA: He *framed* him.
 
-BEA: He's dancing on them!
+YOU: He can *run* up *stairs?*
 
-*Экран. 2:31. Жилет висит на крючке в прихожей. Картошка снова внизу. Выкатывает из-за котла что-то круглое, чёрное, с числом. Прячет в жилет. Дзынь.*
+*On the screen, he takes the stairs back up three at a time, then remembers something and comes back. He rolls out a small black iron plate with a number on it and starts pushing it up the stairs, one step at a time. At the top, the red vest is waiting, open. He tucks the plate in. Clink. He zips it shut.*
 
-You both turn around. Potato is asleep on the rug, with the vest lying next to him, and you realize that you have never once held that vest without a dog in it.
+BEA: How long does that take him?
+
+STRONGMAN: All night. *Every* night.
+
+All three of you turn around. Potato is asleep on the rug, and the vest is lying next to him. And you realize that you have never once held that vest without a dog in it.
 
 You pick it up with one hand, like always. And it weighs the same as always. Without the dog.
 
-BEA: Here, let me help.
+STRONGMAN: Let me see that.
 
-She can't even move the zipper. So you lift it a little higher, to look inside, and the collar rips.
+You hand it to him.
 
-*Жилет падает. В полу дыра, ровная, в форме маленького жилета. Очень долгая тишина. Где-то глубоко внизу: бум.*
+*He disappears from the frame. There's a hole in the floor in the shape of a small vest, and around it, a larger one, in the shape of a large man. A long silence. Somewhere far below: boom.*
 
 MOM: Old house!
 
-And behind the boiler, it turns out, there's a little door. It's exactly as tall as a dog.
+STRONGMAN: There's a room down here!
 
-### 12. Тренер
+### 13. The Coach
 
-*Вы проползаете в дверцу на четвереньках. Подвал. Горит настольная лампа. Стена от пола до потолка в бумажках. Посреди пола лежит жилет, вокруг рассыпались диски.*
+*The basement. A desk lamp, still on. One wall is covered in paper from floor to ceiling. The strongman sits among scattered iron plates, holding his hat.*
 
-Down there, a desk lamp is still on. On the wall is a map of your street, covered in hundreds of tiny shoes, with a time written under every one.
+It's a map of your street, with hundreds of tiny shoes on it, and a time written under every one.
 
 BEA: Mailbox, nine minutes. Chimney, four. Birdhouse, six seconds. He was timing you!
 
-YOU: And the two hundred and twelve holes?
+YOU: And the holes?
 
-*Беа ведёт пальцем по графику. Двести двенадцать крестиков. Возле последнего стоит отпечаток лапы: зачёт.*
+STRONGMAN: Back and shoulders. That's beautiful work.
 
-BEA: Back and shoulders.
+*His finger moves along a chart. Two hundred and twelve little crosses.*
 
-YOU: And the mornings? On my chest? Ten times in a row?
+It's all here. Ten years, one line for every single day, and the weight goes up, and up, and up. Five pounds. Fifty. Five hundred.
 
-BEA: That's a workout! That's a bench press!
+BEA: The first three months, it just says… "pillow."
 
-In the corner is the pillow, the same one you carried him up with that very first night. You pick it up, and the pillow goes *clink*.
+There are only seven empty squares in the whole thing, all in a row. Last week. Next to them, somebody has pressed a paw into the paper, very hard.
 
-Next to the map are eleven photos of eleven families, all crossed out, and under each one is how long it took them to catch the ball. The twelfth photo is you. Five years old, two seconds, circled twice.
+STRONGMAN: You skipped a week?
 
-Bea walks around between the weights, adding up the numbers. She gets nine hundred and ninety-five pounds. Something comes clicking down the steps. It's Potato, with one more in his teeth. He puts it down with the others and sits.
+YOU: You *told* me to!
 
-BEA: One thousand. The Stone's only nine hundred!
+*Down the steps: click, click, click. It's Potato, with a small plate that rolled away in the fall. He sets it down with the others. Bea does the math.*
 
-*Беа выворачивает жилет. Внутри десять карманов, аккуратных, в два шва.*
+BEA: That's the last one. That makes a thousand. The Stone's only nine hundred.
 
-BEA: And he can sew. In orange.
+YOU: You carried all this? For ten years?
 
-But you're only looking at the weights.
-
-YOU: You carried all this around for ten years?
-
-Potato looks at you, and he waits, very patiently. And about two seconds later, you get there. He was only sitting in it.
+Potato looks at you, and he waits, very patiently. And about two seconds later, it hits you. He was only sitting in it.
 
 You carried it.
 
-YOU: But what for?
+*The strongman quietly starts to clap. Potato lifts one paw: enough.*
 
-*Картошка кладёт лапу на стену. Под лапой старая фотография, она висит отдельно от всего.*
+But Bea is still looking at the wall.
 
-### 13. Хэнк
+BEA: What's this one? Two minutes to six. No score. No weight. Just a check mark. Every single morning.
 
-*Крупно фотография. Восемь человек в синих куртках на снегу. У одного огромная седая борода и огромные брови. На плечах у него пёс с точно такими же бровями.*
+STRONGMAN: Warm-up.
+
+*Three thousand six hundred check marks, in long, careful rows.*
+
+And above the desk there are eleven photos of eleven families, all crossed out, and under each one is how long it took them to catch the ball. The twelfth one is you. Two seconds. Circled twice.
+
+Nobody's laughing now. You always thought he picked you.
+
+He timed you.
+
+YOU: What did you need me for?
+
+*Potato puts his paw on the wall. Under the paw is an old photograph, hanging apart from everything else.*
+
+### 14. Hank
+
+*The photograph, close. Eight people in blue jackets, in the snow. One has a huge gray beard and enormous eyebrows. On his shoulders is a dog with exactly the same ones.*
 
 On the back, it says: Mountain Rescue. Hank and Major.
 
@@ -370,13 +434,13 @@ BEA: His name was Major?
 
 YOU: And I named him Potato.
 
-*Картошка на секунду закрывает глаза.*
+*Potato closes his eyes for a second.*
 
-Everybody in town remembers Hank. Nobody ever thought to ask about the dog. Hank lives in the nursing home now, and they don't take dogs, and that's how Major ended up at the shelter. You bend down to pick Potato up, brace your back, same as always, and almost put him through the ceiling.
+Bea makes one phone call. Hank lives in the nursing home on the edge of town. They don't take dogs, and that's how Major ended up in a shelter. You bend down to pick him up, brace your back, same as always, and almost put him through the ceiling.
 
 Without the vest, he weighs eighteen pounds. For ten years, you thought you had a heavy dog.
 
-*На двери перечёркнутая собака. Ты идёшь по коридору. Из ворота толстовки торчат две брови.*
+*A door with a crossed-out dog on it. You walk down a corridor. Two eyebrows stick out of the collar of your hoodie.*
 
 NURSE: No dogs allowed.
 
@@ -388,135 +452,169 @@ Hank is in a wheelchair by the window, looking at the mountain. Potato doesn't r
 
 HANK: Hello, Major.
 
-Hank tells the story without looking away from the window. Twelve years ago, in a blizzard, an avalanche buried him on the north slope.
+He tells you the story without looking away from the window. Twelve years ago, in a blizzard, an avalanche buried him on the north slope.
 
 HANK: He found me in four minutes. That dog can find anybody. But then what? He's got no hands. He couldn't pull me out.
 
-So Major did what he could. He dug out the old man's face, climbed up on his chest to keep it warm, and started to bark. By midnight, his voice was gone. He never barked again.
+So Major dug him out down to the chest, climbed up on top to keep him warm, and barked for help. By midnight, his voice was gone. He never barked again.
 
-HANK: I kept falling asleep, and he'd stick his ear right in my mouth. Checking if I was breathing. I'd push him off, he'd climb back up. If I was breathing, fine, we'd lie there some more. All night long.
+So you tell him everything. The vest, the wall, the eleven families.
+
+*Hank finally turns around. He looks at your shoulders. Your back. Your hands.*
+
+HANK: He wasn't looking for a family. He was looking for hands.
+
+So that's what you are. You nod. You look at your hands, and you don't know where to put them.
+
+*You're almost at the door. You stop.*
+
+YOU: Then what are the check marks for?
+
+HANK: What check marks?
+
+YOU: Every morning. Two minutes to six. He puts his ear in my mouth.
+
+And the old man stops looking at you. He looks at the dog.
+
+HANK: I kept falling asleep, up there. And if you sleep, you don't wake up. So he'd stick his ear right in my mouth. Checking if I was still breathing. I'd push him off, he'd climb back up. All night long.
 
 YOU: When did they find you?
 
 HANK: Two minutes to six.
 
-*Ты смотришь на Картошку. Картошка смотрит в окно.*
+*Five seconds of silence. Your room, in the dark, 5:58. You're five. You're six. You're nine. You're fourteen. A small gray dog leans down to your face. You push him away, he comes back. Until he hears you breathe. Only then does he go to sleep.*
 
-It was never a workout.
+That was never training.
 
-*Пять секунд тишины. Детская, темно, 5:58. Тебе пять, шесть, девять, четырнадцать. Маленькая серая собака наклоняется к твоему лицу. Ты спихиваешь её, она возвращается. Пока не услышит вдох. И только потом ложится спать.*
+### 15. Two Steps
 
-Finally, Hank turns around, and he takes a good look at you. Your shoulders, your back, your hands.
-
-HANK: Eleven families, huh? Well. He wasn't looking for a family. He was looking for hands.
-
-### 14. Две ступеньки
-
-*Двор, 5:58. Ты в новеньких кроссовках, со свистком. Напротив сидит Картошка.*
+*The yard, 6:15. Brand-new sneakers, a whistle around your neck. Potato sits across from you.*
 
 So now it's official.
 
 YOU: Good morning, Coach! What have we got today?
 
-Potato looks at the sneakers, he looks at the whistle, and he goes back inside. You ask him to hide the shoe somewhere really hard, and he puts it on your foot.
+Potato looks at the sneakers. He looks at the whistle. He goes back inside. You ask him to hide the shoe somewhere really hard, and he puts it on your foot.
 
 BEA: You were better at this when you didn't know.
 
-That night, he sits down at the bottom of the stairs, and he waits. And you stand there grinning, because now you know everything.
+And one night in October, he sits down at the bottom of the stairs, and he waits. And you stand there grinning, because now you know everything.
 
 YOU: Oh, no you don't. I saw you with that cheese. Walk up yourself, dancer!
 
-You walk up alone, and your arms feel strangely empty. He puts one paw on the first step, and he looks up at you.
+You go up alone. He puts one paw on the first step, and he looks up at you.
 
 YOU: Good night, Major.
 
-*Утро. Солнце. Будильник: 8:10. На груди никого.*
+*Morning. Sun. The alarm clock: 8:10. There's nobody on your chest.*
 
-In the morning, it's the sun that wakes you up. It's ten past eight, and there's nobody on your chest.
+In the morning, it's the sun that wakes you up. It's eight ten.
 
-Potato is asleep on the second step. Mom had the night shift, so there was nobody to come and wake you. And he'd been climbing all night, to get to you by six.
+Potato is asleep on the second step. Mom had the night shift, and nobody heard him. He'd been climbing all night, to get to you by six.
 
-*Ты стоишь наверху в пижаме. Между вами двенадцать ступенек.*
+*You stand at the top in your pajamas. There are twelve steps between you.*
 
-You call Bea. She's been up all night, watching the rest of the recordings.
+You call Bea. She's still got the recordings.
 
-YOU: What's on them?
+YOU: The camera. How does he look on the stairs?
 
 For a long time, there's nothing on the line.
 
-BEA: The one with the cheese is from seven years ago. Three years ago, he's just walking up. Last year, he stops to rest on step nine.
+BEA: Seven years ago, with the cheese, he's running. Three years ago, he's walking. And then there's that week in June.
 
-YOU: And this year?
+YOU: I was saving my arms.
 
-BEA: This year, he never goes up on his own. Not once. He just sits at the bottom, and he waits for you.
+BEA: The first night, he starts at four in the morning. By Friday, he has to start at eleven at night. He stops on every step.
+
+Four minutes after six. You put him on a diet.
 
 For years, he pretended he couldn't do the stairs. And then one day it was true, and he had no way to tell you.
 
-And you think about the shoe. The chimney, the fence, the gate, the doormat. You thought you'd gotten good at finding it.
+And you think about the shoe. The chimney, the fence, the gate, the doormat. You weren't a machine.
 
 He just couldn't make it to the fence anymore.
 
-You sit down next to him, on the second step. He puts his head on your neck. You're nowhere near step nine, and he isn't sleepy at all.
+You sit down next to him, on the second step. He puts his head on your neck, right where he always does. He isn't sleepy. He never was. That was him saying: keep going.
 
-You pick him up with both hands. He weighs eighteen pounds, and you've never carried anything so carefully.
+You pick him up with both hands. Eighteen pounds.
 
-*Внизу открывается входная дверь. Мама в форме, только с работы. Она видит вас обоих и всё понимает.*
+*Below, the front door opens. Mom, in her uniform, just off work. She sees the two of you, and she understands.*
 
 YOU: Mom, did you know it was hard for him?
 
-MOM: I knew. I thought that's why you still carried him.
+MOM: I knew. I thought you did, too. I thought that's why you still carried him.
 
-### 15. На гвозде
+### 16. Retired
 
-*Прихожая. Пустой красный жилет висит на гвозде. Рядом табличка из картона: «Пенсия».*
+*The hallway. The empty red vest hangs on a nail. Next to it, a cardboard sign: RETIRED.*
 
-From that day on, Potato is retired. You build him a nice long ramp up the side of the stairs, with carpet on it. He inspects it, he walks around it, and he sits down at the bottom to wait for you. You try to teach him to shake hands, and you sit in front of him for forty minutes with a piece of cheese.
+From that day on, Potato is retired, and you never miss a night. You build him a nice long ramp up the side of the stairs, with carpet on it. He inspects it, walks around it, and sits down at the bottom to wait for you.
 
-YOU: Shake. Come on, please. Shake.
+*Gerald is watching from the fence. He's looking at the vest.*
 
-*Картошка даёт лапу. Второй забирает сыр.*
+In December, it snows for three days straight. Then, around noon, the sun comes out, and the whole town hauls its sleds up the mountain. Pip stops at your door with his. He's six now. The mittens finally fit.
 
-Gerald is watching this from the fence, and he looks like he's taking notes.
+PIP: Can Potato come?
 
-In December, it snows for three days straight. Then, around noon, the sun comes out, and the whole town drags their sleds up the mountain. But Potato is sitting at the window, shaking, and there isn't a cloud in the sky. You know what he sees out there now. It's just an old memory, you think, and you bring him a blanket. By three o'clock, you can't see the mountain at all.
+Potato walks over, and he puts one paw on Pip's shoe. The left one.
+
+YOU: It's okay, buddy. The storm's over.
+
+And you lift the paw off. It doesn't weigh a thing.
+
+*Pip runs off with his sled. Potato stays in the open door and watches him go. Snow begins to fall behind the mountain.*
+
+By three o'clock, you can't see the mountain at all.
 
 At four twenty, the phone rings.
 
 BEA: It's Pip. His sled went over the ridge. And he went after it.
 
-### 16. Ты не знаешь где
+At noon, there was a paw on that boy's shoe. You know what that means. You've known since you were seven. And you lifted it off.
 
-*База спасателей у подножия. Прожекторы, снег стеной, тридцать человек с верёвками. Среди них Силач с лопатой и Тайлер.*
+### 17. You Don't Know Where
+
+*The rescue base at the foot of the mountain. Floodlights, a wall of snow, thirty people with ropes. Among them, the Strongman and Tyler, with shovels.*
 
 The helicopter can't fly in this, and Pip's tracks were gone in ten minutes. But they've got you, the strongest person any of them has ever seen, and you do everything you know how to do.
 
-There's a pine tree across the road, so you move the pine tree. You lift up the whole corner of a cabin, in case Pip crawled underneath.
+You lift up the whole corner of a cabin, in case Pip crawled underneath.
 
 CHIEF: Stop! He's not there!
 
-All of that takes you six minutes. Major would have found him in four. You can lift anything on this mountain. You just don't know where he is.
+So you put it down, and you run for the next thing you can lift.
 
-*За спиной, один раз, хрипло: «Гав».*
+CHIEF: Kid! Where are you going?
+
+And you don't have an answer. You can lift anything on this mountain. You just don't know where he is.
+
+*Behind you. Once. Hoarse. A bark.*
 
 He's lived with you for ten years, and this is the first time you've ever heard his voice.
 
-*В дверях базы стоит Картошка в красном жилете, воротник зашит ярко-оранжевой ниткой. За ним мама с ключами от машины и Хэнк в коляске, под пледом.*
+*In the doorway of the base stands Potato, in the red vest, its collar mended with bright orange thread. Behind him, Mom with the car keys, and Hank in his wheelchair, under a blanket.*
 
-MOM: He took the vest down himself. And he wouldn't let me drive past the nursing home.
+MOM: He took the vest down himself. And he made me stop at the nursing home.
 
 Potato jumps into the snow, and it swallows him up to the eyebrows. He takes one step, and then half a step. You've seen that look before. He's back on that second step.
 
-You pick him up and tuck him under your arm. The vest is empty, and nothing clinks. Potato lifts his nose, he catches the wind, and he turns his head to the left.
+You pick him up and tuck him under your arm. The vest is empty, and nothing clinks. Potato lifts his nose, catches the wind, and turns his head to the left.
 
-So you turn left.
+CHIEF: Nobody goes up there alone!
+
+HANK: He's not alone.
+
+*Without a word, the chief clips a radio onto your jacket.*
+
+Potato is still looking left. So you turn left.
 
 He finds. You carry.
 
-### 17. Левый
+### 18. The Left One
 
-*Склон. Темно. Фонарь выхватывает снег и две брови у тебя под рукой. Нос поворачивается, как стрелка компаса.*
+*The slope. Dark. A flashlight catches snow, and two eyebrows under your arm. The nose turns like the needle of a compass.*
 
-Left, then up, then a little more left. You can't feel your face, but you've been walking through the snow in one shoe every January since you were six. The ridge is right there, and you start to run.
+Left, then up, then a little more left. You can't feel your face, but you spent half your childhood walking through the snow in one shoe. The ridge is right there, and you start to run.
 
 A paw comes down on the arm that's holding him.
 
@@ -524,51 +622,55 @@ It doesn't push, it just rests there. There was a time when that paw could have 
 
 You stop anyway.
 
-*Секунда. Две. Край гребня в трёх шагах впереди беззвучно уходит вниз.*
+*One second. Two. Three steps ahead, the edge of the ridge drops away without a sound.*
 
 The paw lifts, and you go around.
 
-And then Potato moves his nose one way, and the other way, and he puts his head down. The wind has changed. He looks up at you, with his eyebrows almost gone under the snow. You've never seen him look so lost.
+And then Potato moves his nose one way, and the other way, and he puts his head down. The wind has changed. He looks up at you, with his eyebrows almost gone under the snow. He doesn't know.
 
-So you do what you do every morning. You look left. You look up. Somebody has knocked the snow off the third branch. There's a green mitten hanging on a twig. And under the pine tree, sticking out of the drift, there's a small shoe.
+So you do what you used to do every morning. You look left. You look up. Somebody has knocked the snow off the third branch. There's a green mitten hanging on a twig. And at the end of a long white drift, there's a small shoe sticking out.
 
 The left one.
 
-You set Potato down in the snow, and you dig. You don't have a shovel, but then, you never did. Two hundred and twelve holes, and this is two hundred and thirteen.
+You pull. It's just a shoe.
 
-*Рукав. Варежка. Шапка с зубцами динозавра. Мальчик лежит с закрытыми глазами.*
+You set Potato down in the snow, and you dig. You don't have a shovel, but then, you never did. Two hundred and twelve holes, and this is number two hundred and thirteen.
+
+And then your hands hit wood. A whole pine tree has come down across the drift. You get your shoulder under it. And it's funny. You know this weight. You've been carrying it up to bed.
+
+*The tree goes up. Beneath it, a hollow in the snow. A sleeve. A knitted dinosaur hat. A boy with his eyes closed.*
 
 You can't tell if he's breathing. Your hands are shaking, and the wind is so loud you can't even hear yourself.
 
-But Potato is crawling to him through the snow. He falls in, he climbs out, and he keeps crawling. He gets up on the boy's chest, leans down, and sticks his ear right in Pip's mouth.
+But Potato is crawling to him through the snow. He falls in, climbs out, and keeps crawling. He gets up on the boy's chest, leans down, and sticks his ear right in Pip's mouth.
 
-*Три секунды тишины. Только две брови и снег на них.*
+*Three seconds of silence. Two eyebrows, and the snow on them.*
 
 And for the first time in ten years, Potato's tail moves.
 
 PIP: That tickles.
 
-### 18. Кто кого несёт
+### 19. Who's Carrying Who
 
-*Спуск. Из ворота твоей толстовки торчит шапка-динозавр, из капюшона две брови.*
+*The way down. A dinosaur hat sticks out of the collar of your hoodie, two eyebrows out of the hood.*
 
-Pip rides inside your hoodie, and Potato rides in your hood, right behind your neck. The two of them hardly weigh a thing. But you've only ever carried a thousand pounds up a nice warm staircase, and this is snow up to your waist, and wind in your face, and a mile and a half to go. After a hundred steps, you can't feel your legs.
+Pip rides inside your hoodie, and Potato rides in your hood, right behind your neck. The two of them hardly weigh a thing. But Potato trained you for heavy. Nobody ever trained you for far. The snow is up to your waist, the wind is in your face, and there's a mile and a half to go. After a hundred steps, you can't feel your legs.
 
 So you count. One, two, three. On nine, everything shakes, and a head comes down on your neck. Ten. Eleven. Fourteen.
 
 And back to one.
 
-*Рация на куртке шипит.*
+*The radio on your jacket crackles.*
 
-HANK: Kid! Is Major with you?
+HANK: Kid! How's Major holding up?
 
 YOU: I've got him.
 
-HANK: Who's carrying who?
+HANK: You sure? Who's carrying who?
 
 You'd like to answer him, but you're on step nine.
 
-*Внизу загорается фонарь. Потом второй. Потом тридцать, в два ряда, как перила.*
+*Below, a flashlight comes on. Then another. Then thirty, in two rows, like a banister.*
 
 Bea comes running. A dinosaur pokes out of your hoodie.
 
@@ -578,7 +680,7 @@ BEA: Which one?
 
 PIP: The left one.
 
-*Беа обнимает его вместе с толстовкой, с тобой и с Картошкой.*
+*Bea hugs him, together with the hoodie, you, and Potato.*
 
 Tyler is standing at the door of the base with a shovel. He's been clearing the road for five hours. He looks at your arms, and then he looks at Potato.
 
@@ -588,11 +690,11 @@ And Potato lets him. Tyler shuts his eyes, bends his knees, gets a good grip, an
 
 TYLER: He doesn't weigh anything!
 
-YOU: Yeah. I only just found out myself.
+YOU: Yeah. Took me ten years to find out.
 
-### 19. Как это пишется
+### 20. The Name
 
-*База, утро. Пип под тремя одеялами пьёт какао. Хэнк с пледом на коленях. Начальница спасателей с маленьким значком на ошейник.*
+*The base, morning. Pip drinks cocoa under three blankets. Hank with a blanket on his knees. The chief of rescue is holding a small badge, the size for a collar.*
 
 CHIEF: What's the dog's name?
 
@@ -604,46 +706,48 @@ You crouch down.
 
 YOU: Major?
 
-*Картошка изучает стену.*
+*Potato studies the wall.*
 
 YOU: Potato?
 
 He closes his eyes for a second. And he raises one eyebrow.
 
-CHIEF: Is that short for something?
+CHIEF: Potato. …Is that a rank?
 
-YOU: Nope. That's the whole name.
+HANK: It is now.
 
-Hank moves in across the street, with Bea's family. They had an empty room downstairs. In the mornings, he and Potato look at the mountain together, and neither of them says a word, and that's plenty. The tent is gone. But every night, the strongest man in the world is sitting on the bottom step of your stairs. He's wearing a red vest. It's very small.
+There's no crossed-out dog on Bea's front door. So Hank moves in with them, right across the street. In the mornings, he and Potato look at the mountain together, and neither of them says a word. It's the best conversation either of them has had in years.
+
+And the strongest man in the world? He came by in June to ask one question, and he never left. Every night, he's sitting on the bottom step of your stairs, in a red vest. It's very small.
 
 STRONGMAN: I don't do stairs either.
 
-*Ты вздыхаешь, берёшь под одну руку Картошку, под другую Силача и идёшь наверх. Трескается третья ступенька.*
+*You sigh, tuck Potato under one arm and the Strongman under the other, and start up. Step three cracks.*
 
-### 20. Без двух минут шесть
+### 21. Two Minutes to Six
 
-*Темно. Твоя комната. Будильник: 5:58. На груди никого.*
+*Dark. Your room. The alarm clock: 5:58. There's nobody on your chest.*
 
-At two minutes to six, you open your eyes all by yourself. There's nobody on your chest. Potato is lying next to you on the pillow, and he's lying very, very still.
+At two minutes to six, you open your eyes all by yourself. Potato is lying next to you on the pillow, and he's lying very, very still.
 
 You get up on one elbow. Then you lean down, and you put your ear right up to his mouth.
 
-*Пять секунд тишины.*
+*Five seconds of silence.*
 
-*Лапа упирается тебе в губы и мягко отодвигает твоё лицо.*
+*A paw presses against your lips and gently pushes your face away.*
 
 He's breathing.
 
-You take turns checking now.
+You reach for the pencil, and you put a check mark on the wall.
 
-*Ты ложишься обратно. Голова Картошки сама находит твою шею. Тишина. И вдруг снизу: дзынь.*
+*You lie back down. Potato's head finds your neck by itself. Quiet. And then, from downstairs: clink.*
 
 You both open your eyes.
 
-*Лестница. На нижней ступеньке сидит Джеральд, соседский кот. На нём новенький красный жилет. По краю ровный шов, нитка ярко-оранжевая. Он смотрит на часы.*
+*The stairs. On the bottom step sits Gerald. He's wearing a brand-new red vest, with a neat seam in bright orange thread. He looks at the clock.*
 
 YOU: Mom?!
 
-*Кухня. Мама за швейной машинкой, рядом огромная катушка. Она откусывает оранжевую нитку и поднимает второй жилет, размером с ноготь. На столе ждёт улитка Молния.*
+*The kitchen. Mom at her sewing machine, the giant spool beside her. She bites off an orange thread and holds up one more vest, the size of a fingernail. On the table, Lightning the snail is waiting.*
 
 MOM: Old house!
