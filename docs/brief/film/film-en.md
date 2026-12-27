@@ -140,11 +140,11 @@ A truck goes by, so close that it takes your hat.
 
 So now you know. When there's a paw on your shoe, you wait. And the two of you never talk about it.
 
-And that night, while you're asleep, a light comes on under the kitchen floor.
+And that night, while you're asleep, a light comes on under the stairs.
 
-*Through the cracks between the floorboards: a lamp, and the shadow of two enormous eyebrows.*
+*Through the cracks between the steps: a lamp, and the shadow of two enormous eyebrows.*
 
-You don't have a basement.
+There's no door under the stairs.
 
 ### 6. The Cheese
 
@@ -344,7 +344,7 @@ BEA: …You guys have a camera, right?
 
 ### 12. Backwards
 
-*The kitchen, night. A laptop. You, Bea, and the enormous Strongman, squeezed onto one bench. On the screen: the date, seven years ago.*
+*The stairs, night. A laptop. You, Bea, and the enormous Strongman, squeezed onto step nine. On the screen: the date, seven years ago.*
 
 Seven years of recordings, and nobody has ever watched one. Bea pulls up the very first night. On the screen, it's two fourteen in the morning, and the hallway is empty.
 
@@ -362,7 +362,7 @@ BEA: How long does that take him?
 
 STRONGMAN: An hour. *Every* night.
 
-All three of you turn around. Potato is asleep on the rug, and the vest is lying next to him. And you realize that you have never once held that vest without a dog in it.
+All three of you turn around. Potato is asleep one step up, and the vest is lying next to him. And you realize that you have never once held that vest without a dog in it.
 
 You pick it up with one hand. It weighs exactly what Potato weighs. And Potato isn't in it.
 
@@ -370,7 +370,7 @@ STRONGMAN: Let me see that.
 
 You hand it to him.
 
-*He disappears from the frame. There's a hole in the floor in the shape of a small vest, and around it, a larger one, in the shape of a large man. A long silence. Somewhere far below: boom.*
+*He disappears from the frame. There's a hole in step nine in the shape of a small vest, and around it, a larger one, in the shape of a large man. A long silence. Then, underneath: boom.*
 
 MOM: Old house!
 
@@ -378,29 +378,35 @@ STRONGMAN: There's a room down here!
 
 ### 13. The Coach
 
-*The basement. A desk lamp, still on. One wall is covered in paper from floor to ceiling. The strongman sits among scattered iron plates, holding his hat.*
+*The dark space under the stairs. A desk lamp, still on. The strongman sits among scattered iron plates, holding his hat, and looks straight up. The camera turns up with him: fourteen steps, seen from underneath, and every one of them is covered in tiny writing.*
 
-It's a map of your street, with hundreds of tiny shoes on it, and a time written under every one.
+On the back of step two is your whole street, with hundreds of tiny shoes on it, and a time written under every one.
 
 BEA: Mailbox, nine minutes. Chimney, four. Birdhouse, six seconds. He was timing you!
 
 YOU: And the holes?
 
-STRONGMAN: Back and shoulders. That's beautiful work.
+STRONGMAN: Step three. Back and shoulders. That's beautiful work.
 
-*His finger moves along a chart. Two hundred and twelve little crosses.*
+*His finger moves along the wood. Two hundred and twelve little crosses.*
 
-It's all here. Ten years, one line for every single day, and the weight goes up, and up, and up. Five pounds. Fifty. Five hundred.
+And then come the years. Ten steps, ten years, one line for every single day, and the weight goes up, and up, and up. Five pounds. Fifty. Five hundred.
+
+BEA: Where's year five?
+
+*The strongman pulls a very long splinter out of his hat.*
+
+The whole thing was right under your feet. You've been stepping on it every single night.
 
 BEA: The first three months, he hid it in his pillow.
 
-There are only seven empty squares in the whole thing, all in a row. Last week. Next to them, somebody has pressed a paw into the paper, very hard.
+There are only seven empty squares in the whole thing, all in a row, on the very last step. Last week. Next to them, somebody has pressed a paw into the wood, very hard.
 
 STRONGMAN: You skipped a week?
 
 YOU: You *told* me to!
 
-*Down the steps: click, click, click. It's Potato, with a small plate that rolled away in the fall. He sets it down with the others. Bea does the math.*
+*Click, click, click. A loose board swings open, exactly the size of one small dog. It's Potato, with a plate that rolled away in the fall. He sets it down with the others. Bea does the math.*
 
 BEA: That's the last one. That makes a thousand. The Stone's only nine hundred.
 
@@ -412,15 +418,15 @@ You carried it.
 
 *The strongman quietly starts to clap. Potato lifts one paw: enough.*
 
-But Bea is still looking at the wall.
+But Bea is still looking up.
 
-BEA: What's this one? Two minutes to six. No score. No weight. Just a check mark. Every single morning.
+BEA: What's this one? It's on every step. Two minutes to six. No score. No weight. Just a check mark. Every single morning.
 
 STRONGMAN: Warm-up.
 
-*Three thousand six hundred check marks, in long, careful rows.*
+*Three thousand six hundred check marks, in long, careful rows, all the way up into the dark.*
 
-And above the desk there are eleven photos of eleven families, all crossed out, and under each one is how long it took them to catch the ball. The twelfth one is you. Two seconds. Circled twice.
+And on the back of the bottom step there are eleven photos of eleven families, all crossed out, and under each one is how long it took them to catch the ball. The twelfth one is you. Two seconds. Circled twice.
 
 Nobody's laughing now. You always thought you picked him.
 
@@ -428,13 +434,21 @@ He timed you.
 
 YOU: What did you need me for?
 
-*Potato puts his paw on the wall. Under the paw is an old photograph, hanging apart from everything else.*
+*Potato walks over to the vest. The fall has ripped its collar open. He puts a paw on the torn lining. Under the red cloth there's a patch, old and faded.*
 
 ### 14. Hank
 
-*The photograph, close. Eight people in blue jackets, in the snow. One has a huge gray beard and enormous eyebrows. On his shoulders is a dog with exactly the same ones.*
+*The patch, close. A white mountain. Faded thread, almost gone.*
 
-On the back, it says: Mountain Rescue. Hank and Major.
+It says: Mountain Rescue. Hank and Major.
+
+So it was his all along. You carried it for ten years, and you never once looked inside.
+
+YOU: Mom?! Where did you get this?
+
+MOM: It was on our porch! It had a little price tag on it!
+
+*All of them look at Potato. Potato looks at the ceiling.*
 
 BEA: His name was Major?
 
@@ -442,7 +456,7 @@ YOU: And I named him Potato.
 
 *Potato closes his eyes for a second.*
 
-Bea makes one phone call. Hank lives in the nursing home on the edge of town. They don't take dogs, and that's how Major ended up in a shelter. You bend down to pick him up, brace your back, same as always, and almost put him through the ceiling.
+The strongman stays to fix step nine, and Bea makes one phone call. Hank lives in the nursing home on the edge of town. They don't take dogs, and that's how Major ended up in a shelter. You bend down to pick him up, brace your back, same as always, and almost put him through the ceiling.
 
 Without the vest, he weighs eighteen pounds. For ten years, you thought you had a heavy dog.
 
@@ -454,7 +468,7 @@ YOU: It's a beard.
 
 NURSE: It blinked.
 
-Hank is in a wheelchair by the window, looking at the mountain. Potato doesn't run to him. He walks all the way across the room, and he puts one paw on the old man's shoe.
+Hank is in a wheelchair by the window, looking at the mountain. He's got a huge gray beard, and enormous eyebrows. Exactly the same ones. Potato doesn't run to him. He walks all the way across the room, and he puts one paw on the old man's shoe.
 
 HANK: Hello, Major.
 
@@ -464,7 +478,7 @@ HANK: He found me in four minutes. That dog can find anybody. But then what? He'
 
 So Major dug him out down to the chest, climbed up on top to keep him warm, and barked for help. By midnight, his voice was gone. He never barked again.
 
-So you tell him everything. The vest, the wall, the eleven families.
+So you tell him everything. The vest, the stairs, the eleven families.
 
 *Hank finally turns around. He looks at your shoulders. Your back. Your hands.*
 
@@ -600,7 +614,7 @@ And you don't have an answer. You can lift anything on this mountain. You just d
 
 He's lived with you for ten years, and this is the first time you've ever heard his voice.
 
-*In the doorway of the base stands Potato, in the red vest, its collar mended with bright orange thread. Behind him, Mom with the car keys, and Hank in his wheelchair, under a blanket.*
+*In the doorway of the base stands Potato, in the red vest. The collar is mended with bright orange thread, and the old rescue patch is on the outside now. Behind him, Mom with the car keys, and Hank in his wheelchair, under a blanket.*
 
 MOM: He took the vest down himself. And he made me stop at the nursing home.
 
