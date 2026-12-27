@@ -2,7 +2,7 @@
 
 **Backup titles:** What If Nobody on Earth Could Lift Your DOG… Except YOU? · What If You Carried a 1,000-Pound DOG for 10 YEARS… and Had NO Idea?
 
-**Cover:** a schoolyard in bright sun. Left: a giant, red-faced strongman straining with both hands on a torn leash, the asphalt broken under his feet. Right, much bigger: you, yawning, with a small gray dog in a red vest under one arm. The vest is open on a black plate that says 1000 LB. The dog looks at the viewer, a paw to his lips. No other text.
+**Cover:** see `upakovka.md` and `oblozhka-primer.jpg`.
 
 Plain text is spoken: the narrator plays every voice. *Italics are what we see or hear.* Chapter 1 is already recorded, its words are locked.
 
@@ -44,22 +44,6 @@ And under your bed, something goes…
 
 That winter, Potato gets a little red vest. Mom says she found it on sale, although it fits him suspiciously well. She mends everything in the house with the same bright orange thread, because it's the only color she has. And from that day on, there's one rule. Nobody touches the vest.
 
-Other kids walk their dogs on a leash. You carry yours under one arm, while he silently inspects the neighborhood.
-
-NEIGHBOR: Is he sick?
-
-MOM: No. He's management.
-
-*The town square. In the middle, on the grass, something huge under a green tarp. A sign: THE STONE. 900 LB. Behind the rooftops, a white mountain.*
-
-Every walk ends in the town square, because that's where Potato puts a paw on your arm. Under the green tarp is the Stone. Nine hundred pounds. Once a year, at the fair, the tarp comes off, and anybody fifteen or older gets one try. They've been trying for twenty-one years. Nobody's ever done it.
-
-Potato looks at the Stone. He looks at your arms. He looks at the Stone again.
-
-YOU: What?
-
-And then, for a long time, he looks at the mountain.
-
 *Summer. An inflatable pool. Potato sits on the bottom in his vest, looking up. A drinking straw sticks out of the water.*
 
 MOM: Isn't he hot in that?
@@ -75,6 +59,22 @@ By the time you're six, there's a crack in step three.
 YOU: Mom, did we do that?
 
 MOM: It's an old house.
+
+Other kids walk their dogs on a leash. You carry yours under one arm, while he silently inspects the neighborhood.
+
+NEIGHBOR: Is he sick?
+
+MOM: No. He's management.
+
+*The town square. In the middle, on the grass, something huge under a green tarp. A sign: THE STONE. 900 LB. Behind the rooftops, a white mountain.*
+
+And every walk ends in the town square, because that's where Potato puts a paw on your arm. Under the green tarp is the Stone. Nine hundred pounds. Once a year, at the fair, the tarp comes off, and anybody fifteen or older gets one try at picking it up. In twenty-one years, nobody's moved it an inch. One guy brought his horse. The horse quit.
+
+Potato looks at the Stone. He looks at your arms. He looks at the Stone again.
+
+YOU: What?
+
+He sighs. And then, for a long time, he looks at the mountain. Like it owes him something.
 
 ### 3. Two Minutes to Six
 
@@ -139,6 +139,12 @@ A truck goes by, so close that it takes your hat.
 *The hat rides away on the truck's mirror. The paw lifts. Potato is looking the other way, as if he had nothing to do with it.*
 
 So now you know. When there's a paw on your shoe, you wait. And the two of you never talk about it.
+
+And that night, while you're asleep, a light comes on under the kitchen floor.
+
+*Through the cracks between the floorboards: a lamp, and the shadow of two enormous eyebrows.*
+
+You don't have a basement.
 
 ### 6. The Cheese
 
@@ -236,7 +242,7 @@ YOU: I'm a machine!
 
 *Night. The hallway. Out the window, a black mountain and thick snow. Potato sits at the glass without his vest. He's very small.*
 
-There's one kind of night when Potato doesn't care about training, or shoes, or cheese. When it snows, he sits at the window and looks at the mountain.
+There's one kind of night when Potato doesn't care about shoes, or holes, or Gerald. When it snows, he sits at the window and looks at the mountain.
 
 You're thirteen the first time you wake up and the pillow next to you is cold. It's three in the morning. You go downstairs and sit on the floor beside him. The heater is on, and he's shaking.
 
@@ -264,7 +270,7 @@ YOU: Not tonight, buddy. I'm saving my arms.
 
 You go up alone. On step nine, you slow down, out of habit. But nothing lands on your neck.
 
-*Two in the morning. The vest lies empty at the bottom of the stairs.*
+*Four in the morning. The vest lies empty at the bottom of the stairs.*
 
 But at two minutes to six, there's an ear in your mouth.
 
@@ -340,11 +346,11 @@ BEA: …You guys have a camera, right?
 
 *The kitchen, night. A laptop. You, Bea, and the enormous Strongman, squeezed onto one bench. On the screen: the date, seven years ago.*
 
-Seven years of recordings, and nobody has ever watched one. Bea opens the very first night. On the screen, it's two fourteen in the morning, and the hallway is empty.
+Seven years of recordings, and nobody has ever watched one. Bea pulls up the very first night. On the screen, it's two fourteen in the morning, and the hallway is empty.
 
-And then Potato comes down the stairs. No vest. Backwards. And, as far as you can tell, enjoying himself.
+And then Potato comes down the banister. No vest. Backwards. And, as far as you can tell, enjoying himself.
 
-*He slides down the banister, opens the fridge with one paw, takes the cheese. He walks out the front door, crosses to the fence, and sprinkles the crumbs, one by one, onto Gerald's sleeping whiskers.*
+*He lands, opens the fridge with one paw, takes the cheese. He walks out the front door, crosses to the fence, and sprinkles the crumbs, one by one, onto Gerald's sleeping whiskers.*
 
 BEA: He *framed* him.
 
@@ -354,11 +360,11 @@ YOU: He can *run* up *stairs?*
 
 BEA: How long does that take him?
 
-STRONGMAN: All night. *Every* night.
+STRONGMAN: An hour. *Every* night.
 
 All three of you turn around. Potato is asleep on the rug, and the vest is lying next to him. And you realize that you have never once held that vest without a dog in it.
 
-You pick it up with one hand, like always. And it weighs the same as always. Without the dog.
+You pick it up with one hand. It weighs exactly what Potato weighs. And Potato isn't in it.
 
 STRONGMAN: Let me see that.
 
@@ -386,7 +392,7 @@ STRONGMAN: Back and shoulders. That's beautiful work.
 
 It's all here. Ten years, one line for every single day, and the weight goes up, and up, and up. Five pounds. Fifty. Five hundred.
 
-BEA: The first three months, it just says… "pillow."
+BEA: The first three months, he hid it in his pillow.
 
 There are only seven empty squares in the whole thing, all in a row. Last week. Next to them, somebody has pressed a paw into the paper, very hard.
 
@@ -416,7 +422,7 @@ STRONGMAN: Warm-up.
 
 And above the desk there are eleven photos of eleven families, all crossed out, and under each one is how long it took them to catch the ball. The twelfth one is you. Two seconds. Circled twice.
 
-Nobody's laughing now. You always thought he picked you.
+Nobody's laughing now. You always thought you picked him.
 
 He timed you.
 
@@ -516,11 +522,11 @@ Potato is asleep on the second step. Mom had the night shift, and nobody heard h
 
 You call Bea. She's still got the recordings.
 
-YOU: The camera. How does he look on the stairs?
+YOU: Go back through the recordings. Just the stairs. Just him.
 
 For a long time, there's nothing on the line.
 
-BEA: Seven years ago, with the cheese, he's running. Three years ago, he's walking. And then there's that week in June.
+BEA: Seven years ago, with the cheese, he's running. Three years ago, he's walking. This spring, one plate takes him all night. And then there's that week in June.
 
 YOU: I was saving my arms.
 
@@ -576,15 +582,17 @@ At noon, there was a paw on that boy's shoe. You know what that means. You've kn
 
 *The rescue base at the foot of the mountain. Floodlights, a wall of snow, thirty people with ropes. Among them, the Strongman and Tyler, with shovels.*
 
-The helicopter can't fly in this, and Pip's tracks were gone in ten minutes. But they've got you, the strongest person any of them has ever seen, and you do everything you know how to do.
+The helicopter can't fly in this, and Pip's tracks were gone in ten minutes.
 
-You lift up the whole corner of a cabin, in case Pip crawled underneath.
+CHIEF: I can't send thirty people up there! The whole slope will come down! I need one spot! Where is he?
 
-CHIEF: Stop! He's not there!
+Nobody knows. But they've got you, the strongest person any of them has ever seen. So you do what you know. You lift up the whole corner of a cabin, in case Pip crawled underneath.
+
+CHIEF: He's not there!
 
 So you put it down, and you run for the next thing you can lift.
 
-CHIEF: Kid! Where are you going?
+BEA: Where are you going?
 
 And you don't have an answer. You can lift anything on this mountain. You just don't know where he is.
 
@@ -662,7 +670,11 @@ And back to one.
 
 *The radio on your jacket crackles.*
 
-HANK: Kid! How's Major holding up?
+BEA: Did you find him?!
+
+PIP: I'm in the hoodie!
+
+HANK: And how's Major holding up?
 
 YOU: I've got him.
 
@@ -716,7 +728,17 @@ CHIEF: Potato. …Is that a rank?
 
 HANK: It is now.
 
-There's no crossed-out dog on Bea's front door. So Hank moves in with them, right across the street. In the mornings, he and Potato look at the mountain together, and neither of them says a word. It's the best conversation either of them has had in years.
+*The nursing home. The door with the crossed-out dog. Potato sits on Hank's lap, wearing the badge. Pip is in one shoe.*
+
+That afternoon, the nurse is waiting at the nursing home door.
+
+NURSE: No dogs allowed.
+
+Hank looks at the sign. He looks at Potato. And he turns his wheelchair around.
+
+PIP: *We* allow dogs!
+
+So Hank moves in with Bea and Pip, right across the street. In the mornings, he and Potato look at the mountain together, and neither of them says a word.
 
 And the strongest man in the world? He came by in June to ask one question, and he never left. Every night, he's sitting on the bottom step of your stairs, in a red vest. It's very small.
 
