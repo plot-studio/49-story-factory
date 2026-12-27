@@ -30,7 +30,7 @@
 |---|---|
 | Слева, треть кадра | Силач в жёлтой майке. Красный, зубы сжаты, жилы на лбу, пот. Откинулся назад и двумя руками тянет поводок |
 | В центре | Картошка сидит у тебя на ладони. Красный жилет распахнут, на груди чёрный диск **1000 LB**. Смотрит прямо на зрителя, одна бровь выше, морда серьёзная |
-| Справа, самый крупный | ты: огромный рыжий вихор, пластырь на носу, бирюзовая толстовка с оранжевой заплаткой. Глаза закрыты, огромный зевок. Рука с собакой расслаблена, вторая висит |
+| Справа, самый крупный | ты, такой же, как в ролике. Глаза закрыты, огромный зевок. Рука с собакой расслаблена, вторая висит |
 | Внизу | асфальт под тобой треснул. Под Силачом целый |
 | Фон | солнечная городская площадь, размыт и бледнее героев |
 
@@ -48,7 +48,7 @@ Reference images: 1 — the boy, keep face, hair, band-aid and clothes exactly. 
 Scene: sunny old town square, cafe awning, cobblestones, deep perspective, softly blurred, paler than the characters.
 Left third: a huge bald strongman with a brown moustache and a yellow tank top, face red, teeth clenched, forehead veins, sweat drops. He leans back with his whole body and pulls a blue leash with both hands. The leash is one straight tight line to the dog's collar.
 Center: a small grey schnauzer with huge white eyebrows and beard, open red vest, a big black iron weight disc on the chest, blank. The dog sits on the boy's open palm, looks straight at the viewer, one eyebrow up, completely serious.
-Right, the largest figure: the boy with a big swooping bright orange quiff, beige band-aid across the nose, teal hoodie with one cream chest stripe and a small orange stitched patch, eyes closed, enormous sleepy yawn, body relaxed, holds the dog on one palm as if it weighs nothing.
+Right, the largest figure: the boy, eyes closed, enormous sleepy yawn, body relaxed, holds the dog on one palm as if it weighs nothing.
 Ground: asphalt cracked under the boy's shoes with small flying stones, intact under the strongman.
 Style: thick dark outline, soft volume shading, glossy highlights, rim light, fabric folds, saturated pure colors.
 Avoid: letters, numbers, logos, crowd, arrows, second animal, dark mood, extra fingers, surprised boy, white ball-shaped heads, blue hoodies.
